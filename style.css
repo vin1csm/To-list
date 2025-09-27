@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #060606;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px; /* borda mais arredondada */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* sombra mais suave e maior */
+  width: 350px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.container:hover {
+  transform: translateY(-5px); /* leve elevação ao passar o mouse */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+#addTask {
+  background: #00bfff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#addTask:hover {
+  background: #0099cc;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eee;
+  padding: 0.7rem;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+  
+}
+.title .text {
+  font-size: 2rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #00bfff, #0099cc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.title .emoji {
+  font-size: 2rem;
+  margin-right: 8px;
+  /* Mantém a cor normal do emoji */
+}
+
+
